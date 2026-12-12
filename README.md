@@ -1,5 +1,5 @@
 # unit_converter
- A simple console-based unit converter in C built with a while loop, switch-case menus, and if-else checks. It handles temperature, length, and mass conversions, validates invalid or physically impossible inputs, and displays a session summary on exit.
+
 
 C dili ile yazılmış, konsol üzerinden çalışan basit ve anlaşılır bir birim dönüştürücü uygulamasıdır. Program; `while` döngüsü, `switch-case` menü yapıları ve `if-else` koşullu kontrolleri kullanılarak geliştirilmiştir.
 
